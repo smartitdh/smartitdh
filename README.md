@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hellow World 👋 I'm Dahyun Lee
 
 <!--
 **smartitdh/smartitdh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
